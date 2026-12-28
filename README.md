@@ -2,18 +2,16 @@
 
 # info
 
-i mainly develop things in go. i also use nix (not advanced though) on a regular
-basis and i am able to make web projects. i don't use ai/llm's to write code or
-documentation for my stuff.
+i mainly develop things in go. i also use nix on a regular basis and i am able
+to make web projects. i don't use ai/llm's for my stuff.
 
-my new projects and repositories not required on github are located on
-[codeberg](https://codeberg.org/shimeoki). github account mostly has archived
-projects which were related to university or studying purposes.
+my projects and repositories not required on github are located on
+[codeberg](https://codeberg.org/shimeoki).
 
 ## projects
 
 these are some of my active projects. they are pretty simple yet not very
-mature, counterintuitively. contains codeberg links.
+mature, counterintuitively.
 
 - [obsidian-store](https://github.com/shimeoki/obsidian-store) - a vault
   organization plugin for [obsidian](https://obsidian.md)
